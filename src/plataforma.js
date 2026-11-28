@@ -44,6 +44,7 @@ class Plataforma {
       id: String(raw.id), titulo,
       anio: Number.isFinite(raw.anio) ? raw.anio : null,
       generos: Array.isArray(raw.generos) ? raw.generos.map(String) : [],
+      poster: typeof raw.poster === 'string' ? raw.poster : null,
       suma: 0, cantidad: 0, promedio: 0,
       recientes: new ColaCircular(this.capacidadResenas),
     });
