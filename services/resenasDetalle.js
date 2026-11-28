@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import { cargarJSONL } from '../src/archivos.js';
 import { obtenerPlataforma } from './plataforma.js';
+import path from 'node:path';
 export function buscarLocal(ficha) {
   const lista = obtenerPlataforma().peliculas;
   const catalogo = JSON.parse(fs.readFileSync(path.join(process.cwd(),'data','peliculas.json'),'utf8'));
