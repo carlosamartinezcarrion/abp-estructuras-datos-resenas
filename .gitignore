@@ -1,0 +1,20 @@
+# Dependencias
+node_modules/
+
+# Archivos generados por Next.js
+.next/
+out/
+
+# Variables secretas (tokens y claves)
+.env
+.env.*
+
+# Plantilla de configuración pública
+!.env.example
+
+# Reseñas generadas al utilizar la aplicación
+data/resenas.jsonl
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
