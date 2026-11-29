@@ -1,14 +1,2135 @@
 [
-  { "id": 1,  "titulo": "The Godfather",            "anio": 1972, "generos": ["Drama", "Crimen"] },
-  { "id": 2,  "titulo": "The Godfather Part II",    "anio": 1974, "generos": ["Drama", "Crimen"] },
-  { "id": 3,  "titulo": "The Shawshank Redemption", "anio": 1994, "generos": ["Drama"] },
-  { "id": 4,  "titulo": "The Green Mile",           "anio": 1999, "generos": ["Drama", "Fantasía"] },
-  { "id": 5,  "titulo": "Pulp Fiction",             "anio": 1994, "generos": ["Crimen", "Drama"] },
-  { "id": 6,  "titulo": "Inception",                "anio": 2010, "generos": ["Ciencia ficción", "Acción"] },
-  { "id": 7,  "titulo": "The Dark Knight",          "anio": 2008, "generos": ["Acción", "Crimen"] },
-  { "id": 8,  "titulo": "Interstellar",             "anio": 2014, "generos": ["Ciencia ficción", "Drama"] },
-  { "id": 9,  "titulo": "Titanic",                  "anio": 1997, "generos": ["Drama", "Romance"] },
-  { "id": 10, "titulo": "Avatar",                   "anio": 2009, "generos": ["Ciencia ficción", "Acción"] },
-  { "id": 11, "titulo": "The Matrix",               "anio": 1999, "generos": ["Ciencia ficción", "Acción"] },
-  { "id": 12, "titulo": "Parasite",                 "anio": 2019, "generos": ["Drama", "Suspenso"] }
+  {
+    "id": 1,
+    "titulo": "The Godfather",
+    "anio": 1972,
+    "generos": [
+      "Drama",
+      "Crimen"
+    ],
+    "poster": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "The Godfather Part II",
+    "anio": 1974,
+    "generos": [
+      "Drama",
+      "Crimen"
+    ],
+    "poster": "/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "The Shawshank Redemption",
+    "anio": 1994,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "The Green Mile",
+    "anio": 1999,
+    "generos": [
+      "Drama",
+      "Fantasía"
+    ],
+    "poster": "/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg"
+  },
+  {
+    "id": 5,
+    "titulo": "Pulp Fiction",
+    "anio": 1994,
+    "generos": [
+      "Crimen",
+      "Drama"
+    ],
+    "poster": "/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "Inception",
+    "anio": 2010,
+    "generos": [
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "poster": "/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg"
+  },
+  {
+    "id": 7,
+    "titulo": "The Dark Knight",
+    "anio": 2008,
+    "generos": [
+      "Acción",
+      "Crimen"
+    ],
+    "poster": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+  },
+  {
+    "id": 8,
+    "titulo": "Interstellar",
+    "anio": 2014,
+    "generos": [
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "poster": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg"
+  },
+  {
+    "id": 9,
+    "titulo": "Titanic",
+    "anio": 1997,
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+  },
+  {
+    "id": 10,
+    "titulo": "Avatar",
+    "anio": 2009,
+    "generos": [
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "poster": "/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg"
+  },
+  {
+    "id": 11,
+    "titulo": "The Matrix",
+    "anio": 1999,
+    "generos": [
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "poster": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg"
+  },
+  {
+    "id": 12,
+    "titulo": "Parasite",
+    "anio": 2019,
+    "generos": [
+      "Drama",
+      "Suspenso"
+    ],
+    "poster": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg"
+  },
+  {
+    "id": 13,
+    "titulo": "Batman: Knightfall Part 1: Knightfall",
+    "anio": 2026,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Drama"
+    ],
+    "poster": "/360qdtu2hLnqMu8SVHMywn420w1.jpg"
+  },
+  {
+    "id": 14,
+    "titulo": "Avatar Aang: The Last Airbender",
+    "anio": 2026,
+    "generos": [
+      "Animación",
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "poster": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg"
+  },
+  {
+    "id": 15,
+    "titulo": "Swapped",
+    "anio": 2026,
+    "generos": [
+      "Aventura",
+      "Animación",
+      "Familia",
+      "Fantasía"
+    ],
+    "poster": "/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg"
+  },
+  {
+    "id": 16,
+    "titulo": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "anio": 2025,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Fantasía"
+    ],
+    "poster": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg"
+  },
+  {
+    "id": 17,
+    "titulo": "Accidental Partners",
+    "anio": 2026,
+    "generos": [
+      "Comedia",
+      "Romance"
+    ],
+    "poster": "/j0CIVzeR7hRAPBPGR54qDZoOQpp.jpg"
+  },
+  {
+    "id": 18,
+    "titulo": "Facing El Chapo",
+    "anio": 2026,
+    "generos": [
+      "Crimen",
+      "Acción",
+      "Suspense"
+    ],
+    "poster": "/alpf5v4UqSFawPmG9RX03Or4BDk.jpg"
+  },
+  {
+    "id": 19,
+    "titulo": "Project Hail Mary",
+    "anio": 2026,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg"
+  },
+  {
+    "id": 20,
+    "titulo": "Young Hearts",
+    "anio": 2024,
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/iGCtYxfuvXfy0BD5m6p7vKuPOxS.jpg"
+  },
+  {
+    "id": 21,
+    "titulo": "12 Angry Men",
+    "anio": 1957,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg"
+  },
+  {
+    "id": 22,
+    "titulo": "Schindler's List",
+    "anio": 1993,
+    "generos": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "poster": "/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg"
+  },
+  {
+    "id": 23,
+    "titulo": "Michael",
+    "anio": 2026,
+    "generos": [
+      "Música",
+      "Drama"
+    ],
+    "poster": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg"
+  },
+  {
+    "id": 24,
+    "titulo": "Chainsaw Man - The Movie: Reze Arc",
+    "anio": 2025,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Romance",
+      "Fantasía"
+    ],
+    "poster": "/i69jR67amezdJ3sx6OOvOGn7HAR.jpg"
+  },
+  {
+    "id": 25,
+    "titulo": "Spirited Away",
+    "anio": 2001,
+    "generos": [
+      "Animación",
+      "Familia",
+      "Fantasía",
+      "Aventura"
+    ],
+    "poster": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg"
+  },
+  {
+    "id": 26,
+    "titulo": "My Dearest Assassin",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/ul4dQcA68mtSx8J56N5gEcaCCtP.jpg"
+  },
+  {
+    "id": 27,
+    "titulo": "The Lord of the Rings: The Return of the King",
+    "anio": 2003,
+    "generos": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "poster": "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg"
+  },
+  {
+    "id": 28,
+    "titulo": "Dilwale Dulhania Le Jayenge",
+    "anio": 1995,
+    "generos": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/lfRkUr7DYdHldAqi3PwdQGBRBPM.jpg"
+  },
+  {
+    "id": 29,
+    "titulo": "Your Name.",
+    "anio": 2016,
+    "generos": [
+      "Animación",
+      "Romance",
+      "Drama"
+    ],
+    "poster": "/vfJFJPepRKapMd5G2ro7klIRysq.jpg"
+  },
+  {
+    "id": 30,
+    "titulo": "Harakiri",
+    "anio": 1962,
+    "generos": [
+      "Acción",
+      "Drama",
+      "Historia"
+    ],
+    "poster": "/5konZnIbcAxZjP616Cz5o9bKEfW.jpg"
+  },
+  {
+    "id": 31,
+    "titulo": "The Good, the Bad and the Ugly",
+    "anio": 1966,
+    "generos": [
+      "Western"
+    ],
+    "poster": "/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg"
+  },
+  {
+    "id": 32,
+    "titulo": "Impossible Things",
+    "anio": 2021,
+    "generos": [
+      "Familia",
+      "Drama"
+    ],
+    "poster": "/t2Ew8NZ8Ci2kqmoecZUNQUFDJnQ.jpg"
+  },
+  {
+    "id": 33,
+    "titulo": "Forrest Gump",
+    "anio": 1994,
+    "generos": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg"
+  },
+  {
+    "id": 34,
+    "titulo": "Wildwood",
+    "anio": 2026,
+    "generos": [
+      "Animación",
+      "Aventura",
+      "Fantasía"
+    ],
+    "poster": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
+  },
+  {
+    "id": 35,
+    "titulo": "Spider-Man: Brand New Day",
+    "anio": 2026,
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
+  },
+  {
+    "id": 36,
+    "titulo": "The Lord of the Rings: The Fellowship of the Ring",
+    "anio": 2001,
+    "generos": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "poster": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg"
+  },
+  {
+    "id": 37,
+    "titulo": "GoodFellas",
+    "anio": 1990,
+    "generos": [
+      "Drama",
+      "Crimen"
+    ],
+    "poster": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg"
+  },
+  {
+    "id": 38,
+    "titulo": "Seven Samurai",
+    "anio": 1954,
+    "generos": [
+      "Acción",
+      "Drama"
+    ],
+    "poster": "/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg"
+  },
+  {
+    "id": 39,
+    "titulo": "Grave of the Fireflies",
+    "anio": 1988,
+    "generos": [
+      "Animación",
+      "Drama",
+      "Bélica"
+    ],
+    "poster": "/k9tv1rXZbOhH7eiCk378x61kNQ1.jpg"
+  },
+  {
+    "id": 40,
+    "titulo": "Fight Club",
+    "anio": 1999,
+    "generos": [
+      "Drama",
+      "Suspense"
+    ],
+    "poster": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg"
+  },
+  {
+    "id": 41,
+    "titulo": "Life Is Beautiful",
+    "anio": 1997,
+    "generos": [
+      "Comedia",
+      "Drama"
+    ],
+    "poster": "/74hLDKjD5aGYOotO6esUVaeISa2.jpg"
+  },
+  {
+    "id": 42,
+    "titulo": "The Lord of the Rings: The Two Towers",
+    "anio": 2002,
+    "generos": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "poster": "/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg"
+  },
+  {
+    "id": 43,
+    "titulo": "Cinema Paradiso",
+    "anio": 1988,
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/aRgPnx4aPS96f7CnhJH7IG5dN1A.jpg"
+  },
+  {
+    "id": 44,
+    "titulo": "City of God",
+    "anio": 2002,
+    "generos": [
+      "Drama",
+      "Crimen"
+    ],
+    "poster": "/k7eYdWvhYQyRQoU2TB2A2Xu2TfD.jpg"
+  },
+  {
+    "id": 45,
+    "titulo": "¿Quieres ser mi hijo?",
+    "anio": 2023,
+    "generos": [
+      "Comedia",
+      "Romance"
+    ],
+    "poster": "/6PQJsmuvSMZQMmlJfTpjIkrizUh.jpg"
+  },
+  {
+    "id": 46,
+    "titulo": "Lucy Shimmers and the Prince of Peace",
+    "anio": 2020,
+    "generos": [
+      "Drama",
+      "Familia"
+    ],
+    "poster": "/yfnJ5qIYx7q33fY4jqv9Pu95RSg.jpg"
+  },
+  {
+    "id": 47,
+    "titulo": "The Legend of Hei",
+    "anio": 2019,
+    "generos": [
+      "Animación",
+      "Fantasía",
+      "Acción",
+      "Aventura"
+    ],
+    "poster": "/nWdES36hGwADWWBGzvgT1Z3Xn86.jpg"
+  },
+  {
+    "id": 48,
+    "titulo": "Psycho",
+    "anio": 1960,
+    "generos": [
+      "Terror",
+      "Suspense",
+      "Misterio"
+    ],
+    "poster": "/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg"
+  },
+  {
+    "id": 49,
+    "titulo": "Spider-Man: Into the Spider-Verse",
+    "anio": 2018,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "poster": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg"
+  },
+  {
+    "id": 50,
+    "titulo": "One Flew Over the Cuckoo's Nest",
+    "anio": 1975,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/kjWsMh72V6d8KRLV4EOoSJLT1H7.jpg"
+  },
+  {
+    "id": 51,
+    "titulo": "A Silent Voice: The Movie",
+    "anio": 2016,
+    "generos": [
+      "Animación",
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg"
+  },
+  {
+    "id": 52,
+    "titulo": "A Dog's Will",
+    "anio": 2000,
+    "generos": [
+      "Comedia",
+      "Drama",
+      "Fantasía",
+      "Romance"
+    ],
+    "poster": "/z9Au9XtK0ARzkKGsZCzMkmKgMPf.jpg"
+  },
+  {
+    "id": 53,
+    "titulo": "The Empire Strikes Back",
+    "anio": 1980,
+    "generos": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "poster": "/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg"
+  },
+  {
+    "id": 54,
+    "titulo": "Howl's Moving Castle",
+    "anio": 2004,
+    "generos": [
+      "Fantasía",
+      "Animación",
+      "Aventura"
+    ],
+    "poster": "/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg"
+  },
+  {
+    "id": 55,
+    "titulo": "Hope",
+    "anio": 2013,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/x9yjkm9gIz5qI5fJMUTfBnWiB2o.jpg"
+  },
+  {
+    "id": 56,
+    "titulo": "High and Low",
+    "anio": 1963,
+    "generos": [
+      "Drama",
+      "Crimen",
+      "Suspense",
+      "Misterio"
+    ],
+    "poster": "/tgNjemQPG96uIezpiUiXFcer5ga.jpg"
+  },
+  {
+    "id": 57,
+    "titulo": "Se7en",
+    "anio": 1995,
+    "generos": [
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "poster": "/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg"
+  },
+  {
+    "id": 58,
+    "titulo": "Whiplash",
+    "anio": 2014,
+    "generos": [
+      "Drama",
+      "Música",
+      "Suspense"
+    ],
+    "poster": "/7fn624j5lj3xTme2SgiLCeuedmO.jpg"
+  },
+  {
+    "id": 59,
+    "titulo": "Gabriel's Inferno",
+    "anio": 2020,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "poster": "/oyG9TL7FcRP4EZ9Vid6uKzwdndz.jpg"
+  },
+  {
+    "id": 60,
+    "titulo": "The Pianist",
+    "anio": 2002,
+    "generos": [
+      "Drama",
+      "Bélica"
+    ],
+    "poster": "/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg"
+  },
+  {
+    "id": 61,
+    "titulo": "Once Upon a Time in America",
+    "anio": 1984,
+    "generos": [
+      "Drama",
+      "Crimen"
+    ],
+    "poster": "/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg"
+  },
+  {
+    "id": 62,
+    "titulo": "The Shadow's Edge",
+    "anio": 2025,
+    "generos": [
+      "Acción",
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "poster": "/cHKo3m8N1fwvEy2ZEr0xGmmMODV.jpg"
+  },
+  {
+    "id": 63,
+    "titulo": "Protector",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Suspense"
+    ],
+    "poster": "/icOZpnGuH9YrEaW3wrw5GJaXGih.jpg"
+  },
+  {
+    "id": 64,
+    "titulo": "The Silence of the Lambs",
+    "anio": 1991,
+    "generos": [
+      "Crimen",
+      "Suspense",
+      "Drama"
+    ],
+    "poster": "/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg"
+  },
+  {
+    "id": 65,
+    "titulo": "Radical",
+    "anio": 2023,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/lOAJYpX608aT0ApIv63ZTnol27Y.jpg"
+  },
+  {
+    "id": 66,
+    "titulo": "Spider-Man: Across the Spider-Verse",
+    "anio": 2023,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "poster": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg"
+  },
+  {
+    "id": 67,
+    "titulo": "Gabriel's Inferno: Part II",
+    "anio": 2020,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "poster": "/x5o8cLZfEXMoZczTYWLrUo1P7UJ.jpg"
+  },
+  {
+    "id": 68,
+    "titulo": "Rear Window",
+    "anio": 1954,
+    "generos": [
+      "Suspense",
+      "Misterio",
+      "Drama"
+    ],
+    "poster": "/ILVF0eJxHMddjxeQhswFtpMtqx.jpg"
+  },
+  {
+    "id": 69,
+    "titulo": "Back to the Future",
+    "anio": 1985,
+    "generos": [
+      "Aventura",
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "poster": "/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg"
+  },
+  {
+    "id": 70,
+    "titulo": "American History X",
+    "anio": 1998,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/x2drgoXYZ8484lqyDj7L1CEVR4T.jpg"
+  },
+  {
+    "id": 71,
+    "titulo": "Princess Mononoke",
+    "anio": 1997,
+    "generos": [
+      "Aventura",
+      "Fantasía",
+      "Animación"
+    ],
+    "poster": "/cMYCDADoLKLbB83g4WnJegaZimC.jpg"
+  },
+  {
+    "id": 72,
+    "titulo": "Remarkably Bright Creatures",
+    "anio": 2026,
+    "generos": [
+      "Drama",
+      "Misterio"
+    ],
+    "poster": "/9HcEqn3D4J6b2Z0jK54id9nA0fr.jpg"
+  },
+  {
+    "id": 73,
+    "titulo": "Gabriel's Inferno: Part III",
+    "anio": 2020,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "poster": "/fYtHxTxlhzD4QWfEbrC1rypysSD.jpg"
+  },
+  {
+    "id": 74,
+    "titulo": "Ikiru",
+    "anio": 1952,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg"
+  },
+  {
+    "id": 75,
+    "titulo": "The Wild Robot",
+    "anio": 2024,
+    "generos": [
+      "Familia",
+      "Animación",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "poster": "/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg"
+  },
+  {
+    "id": 76,
+    "titulo": "Violet Evergarden: The Movie",
+    "anio": 2020,
+    "generos": [
+      "Animación",
+      "Drama",
+      "Fantasía",
+      "Romance"
+    ],
+    "poster": "/bajajkoErDst0JxdFyBkABiF9rW.jpg"
+  },
+  {
+    "id": 77,
+    "titulo": "Dead Poets Society",
+    "anio": 1989,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/erzbMlcNHOdx24AXOcn2ZKA7R1q.jpg"
+  },
+  {
+    "id": 78,
+    "titulo": "Perfect Blue",
+    "anio": 1998,
+    "generos": [
+      "Animación",
+      "Suspense"
+    ],
+    "poster": "/6WTiOCfDPP8XV4jqfloiVWf7KHq.jpg"
+  },
+  {
+    "id": 79,
+    "titulo": "Léon: The Professional",
+    "anio": 1994,
+    "generos": [
+      "Crimen",
+      "Drama",
+      "Acción"
+    ],
+    "poster": "/bxB2q91nKYp8JNzqE7t7TWBVupB.jpg"
+  },
+  {
+    "id": 80,
+    "titulo": "Modern Times",
+    "anio": 1936,
+    "generos": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/uEMekS25hwXrCJOZZ3NKMGcAFJo.jpg"
+  },
+  {
+    "id": 81,
+    "titulo": "Dou kyu sei – Classmates",
+    "anio": 2016,
+    "generos": [
+      "Romance",
+      "Animación"
+    ],
+    "poster": "/cIfRCA5wEvj9tApca4UDUagQEiM.jpg"
+  },
+  {
+    "id": 82,
+    "titulo": "The Great Dictator",
+    "anio": 1940,
+    "generos": [
+      "Comedia",
+      "Bélica"
+    ],
+    "poster": "/nhMXB8GTdswYMCL9nepDZymJCOr.jpg"
+  },
+  {
+    "id": 83,
+    "titulo": "I Swear",
+    "anio": 2025,
+    "generos": [
+      "Drama",
+      "Historia"
+    ],
+    "poster": "/vUwyhNWBKkSwK8ELvEeBRwV724h.jpg"
+  },
+  {
+    "id": 84,
+    "titulo": "It's a Wonderful Life",
+    "anio": 1946,
+    "generos": [
+      "Drama",
+      "Familia",
+      "Fantasía"
+    ],
+    "poster": "/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg"
+  },
+  {
+    "id": 85,
+    "titulo": "Voicemails for Isabelle",
+    "anio": 2026,
+    "generos": [
+      "Romance",
+      "Comedia",
+      "Drama"
+    ],
+    "poster": "/canZTWSxACSnAluir3dCtMxKpA1.jpg"
+  },
+  {
+    "id": 86,
+    "titulo": "The Intouchables",
+    "anio": 2011,
+    "generos": [
+      "Drama",
+      "Comedia"
+    ],
+    "poster": "/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg"
+  },
+  {
+    "id": 87,
+    "titulo": "Sunset Boulevard",
+    "anio": 1950,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/zt8aQ6ksqK6p1AopC5zVTDS9pKT.jpg"
+  },
+  {
+    "id": 88,
+    "titulo": "We All Loved Each Other So Much",
+    "anio": 1974,
+    "generos": [
+      "Drama",
+      "Comedia"
+    ],
+    "poster": "/zGGWYpiKNwjpKxelPxOMqJnUgDs.jpg"
+  },
+  {
+    "id": 89,
+    "titulo": "Counterattack",
+    "anio": 2025,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "poster": "/kxnFdLJhi37ZVFDCL1ka0yeQVU5.jpg"
+  },
+  {
+    "id": 90,
+    "titulo": "Out of the Clear Blue Sky",
+    "anio": 2019,
+    "generos": [
+      "Comedia",
+      "Drama",
+      "Música"
+    ],
+    "poster": "/o9cSEHrXzPOO4OIoT9yrdxc216w.jpg"
+  },
+  {
+    "id": 91,
+    "titulo": "The Quintessential Quintuplets Movie",
+    "anio": 2022,
+    "generos": [
+      "Animación",
+      "Comedia",
+      "Romance"
+    ],
+    "poster": "/sg7klpt1xwK1IJirBI9EHaqQwJ5.jpg"
+  },
+  {
+    "id": 92,
+    "titulo": "Dedicated to my ex",
+    "anio": 2019,
+    "generos": [
+      "Drama",
+      "Comedia"
+    ],
+    "poster": "/xc4bTXVwYNXi10jG9dwcaYt5IpU.jpg"
+  },
+  {
+    "id": 93,
+    "titulo": "Neon Genesis Evangelion: The End of Evangelion",
+    "anio": 1997,
+    "generos": [
+      "Animación",
+      "Ciencia ficción",
+      "Drama",
+      "Fantasía",
+      "Acción"
+    ],
+    "poster": "/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg"
+  },
+  {
+    "id": 94,
+    "titulo": "Once Upon a Time in the West",
+    "anio": 1968,
+    "generos": [
+      "Drama",
+      "Western"
+    ],
+    "poster": "/qbYgqOczabWNn2XKwgMtVrntD6P.jpg"
+  },
+  {
+    "id": 95,
+    "titulo": "Apocalypse Now",
+    "anio": 1979,
+    "generos": [
+      "Drama",
+      "Bélica"
+    ],
+    "poster": "/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg"
+  },
+  {
+    "id": 96,
+    "titulo": "I Want to Eat Your Pancreas",
+    "anio": 2018,
+    "generos": [
+      "Animación",
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/qpV8kvRfAntV7D4aOOsLIz7OdPc.jpg"
+  },
+  {
+    "id": 97,
+    "titulo": "The Lion King",
+    "anio": 1994,
+    "generos": [
+      "Animación",
+      "Familia",
+      "Drama"
+    ],
+    "poster": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg"
+  },
+  {
+    "id": 98,
+    "titulo": "Paths of Glory",
+    "anio": 1957,
+    "generos": [
+      "Bélica",
+      "Drama"
+    ],
+    "poster": "/hGg1UCQSHlXfv2HI9bDHT2OQBam.jpg"
+  },
+  {
+    "id": 99,
+    "titulo": "Miracle in Cell No. 7",
+    "anio": 2019,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/bOth4QmNyEkalwahfPCfiXjNh1r.jpg"
+  },
+  {
+    "id": 100,
+    "titulo": "City Lights",
+    "anio": 1931,
+    "generos": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/bXNvzjULc9jrOVhGfjcc64uKZmZ.jpg"
+  },
+  {
+    "id": 101,
+    "titulo": "Michael Jackson's Thriller",
+    "anio": 1983,
+    "generos": [
+      "Terror",
+      "Música",
+      "Suspense"
+    ],
+    "poster": "/djv4LM6uanJriwpsOyJzaaSp4gf.jpg"
+  },
+  {
+    "id": 102,
+    "titulo": "Josee, the Tiger and the Fish",
+    "anio": 2020,
+    "generos": [
+      "Animación",
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/z1D8xi9x4uEhyFruo7uEHXUMD4K.jpg"
+  },
+  {
+    "id": 103,
+    "titulo": "Avengers: Infinity War",
+    "anio": 2018,
+    "generos": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "poster": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg"
+  },
+  {
+    "id": 104,
+    "titulo": "Once Upon a Studio",
+    "anio": 2023,
+    "generos": [
+      "Animación",
+      "Familia",
+      "Fantasía",
+      "Drama",
+      "Comedia"
+    ],
+    "poster": "/aiy3G1cYWV3LgKZHY6a3jL8bjYL.jpg"
+  },
+  {
+    "id": 105,
+    "titulo": "Avengers: Endgame",
+    "anio": 2019,
+    "generos": [
+      "Aventura",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "poster": "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg"
+  },
+  {
+    "id": 106,
+    "titulo": "Hotarubi no Mori e",
+    "anio": 2011,
+    "generos": [
+      "Romance",
+      "Animación",
+      "Fantasía"
+    ],
+    "poster": "/mDqzHV8UXWWNpZkoAbKmKX1ZxEE.jpg"
+  },
+  {
+    "id": 107,
+    "titulo": "To Live",
+    "anio": 1994,
+    "generos": [
+      "Drama",
+      "Romance",
+      "Bélica"
+    ],
+    "poster": "/bv0qREWTw8TPAtgt22ELp1UlKVl.jpg"
+  },
+  {
+    "id": 108,
+    "titulo": "Clouds",
+    "anio": 2020,
+    "generos": [
+      "Música",
+      "Drama"
+    ],
+    "poster": "/2YvT3pdGngzpbAuxamTz4ZlabnT.jpg"
+  },
+  {
+    "id": 109,
+    "titulo": "Bound by Honor",
+    "anio": 1993,
+    "generos": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "poster": "/8t9ojZ7fyn5iTqKCVjGvJ6nMacN.jpg"
+  },
+  {
+    "id": 110,
+    "titulo": "Saving Private Ryan",
+    "anio": 1998,
+    "generos": [
+      "Bélica",
+      "Drama",
+      "Historia"
+    ],
+    "poster": "/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg"
+  },
+  {
+    "id": 111,
+    "titulo": "Gladiator",
+    "anio": 2000,
+    "generos": [
+      "Acción",
+      "Drama",
+      "Aventura"
+    ],
+    "poster": "/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg"
+  },
+  {
+    "id": 112,
+    "titulo": "Toy Story 5",
+    "anio": 2026,
+    "generos": [
+      "Animación",
+      "Familia",
+      "Comedia",
+      "Aventura"
+    ],
+    "poster": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg"
+  },
+  {
+    "id": 113,
+    "titulo": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+    "anio": 2020,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Fantasía"
+    ],
+    "poster": "/h8Rb9gBr48ODIwYUttZNYeMWeUU.jpg"
+  },
+  {
+    "id": 114,
+    "titulo": "The Legend of 1900",
+    "anio": 1998,
+    "generos": [
+      "Drama",
+      "Música"
+    ],
+    "poster": "/iOcbJ5pxokOPDRgieVDbsFMrCc6.jpg"
+  },
+  {
+    "id": 115,
+    "titulo": "Oldboy",
+    "anio": 2003,
+    "generos": [
+      "Suspense",
+      "Misterio"
+    ],
+    "poster": "/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg"
+  },
+  {
+    "id": 116,
+    "titulo": "The Punisher: One Last Kill",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Drama",
+      "Crimen"
+    ],
+    "poster": "/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg"
+  },
+  {
+    "id": 117,
+    "titulo": "Il Sorpasso",
+    "anio": 1962,
+    "generos": [
+      "Drama",
+      "Comedia",
+      "Aventura"
+    ],
+    "poster": "/4h1ckrJQVcQYjeOkqS8i9BqZ9MI.jpg"
+  },
+  {
+    "id": 118,
+    "titulo": "Rascal Does Not Dream of a Dreaming Girl",
+    "anio": 2019,
+    "generos": [
+      "Animación",
+      "Romance",
+      "Drama",
+      "Fantasía"
+    ],
+    "poster": "/AtFnN4OztDJy8IFwYd5JfU0jlEM.jpg"
+  },
+  {
+    "id": 119,
+    "titulo": "Le Trou",
+    "anio": 1960,
+    "generos": [
+      "Drama",
+      "Suspense",
+      "Crimen"
+    ],
+    "poster": "/xyZhiOz5NHVBUKlpioxjwajy7pm.jpg"
+  },
+  {
+    "id": 120,
+    "titulo": "Woman in the Dunes",
+    "anio": 1964,
+    "generos": [
+      "Drama",
+      "Suspense"
+    ],
+    "poster": "/rE6vtXBDXy3cjyFmxfsDese0Eo4.jpg"
+  },
+  {
+    "id": 121,
+    "titulo": "Innocent Voices",
+    "anio": 2005,
+    "generos": [
+      "Drama",
+      "Bélica"
+    ],
+    "poster": "/hvwB4LdMCLzqXsk5ZjR77vzPkGk.jpg"
+  },
+  {
+    "id": 122,
+    "titulo": "Given",
+    "anio": 2020,
+    "generos": [
+      "Animación",
+      "Drama",
+      "Música",
+      "Romance"
+    ],
+    "poster": "/pegCub2zdYD5As43AOmGsIctuKc.jpg"
+  },
+  {
+    "id": 123,
+    "titulo": "Green Book",
+    "anio": 2018,
+    "generos": [
+      "Drama",
+      "Comedia",
+      "Historia"
+    ],
+    "poster": "/7BsvSuDQuoqhWmU2fL7W2GOcZHU.jpg"
+  },
+  {
+    "id": 124,
+    "titulo": "Life in a Year",
+    "anio": 2020,
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/bP7u19opmHXYeTCUwGjlLldmUMc.jpg"
+  },
+  {
+    "id": 125,
+    "titulo": "Puss in Boots: The Last Wish",
+    "anio": 2022,
+    "generos": [
+      "Animación",
+      "Aventura",
+      "Fantasía",
+      "Comedia",
+      "Familia"
+    ],
+    "poster": "/kuf6dutpsT0vSVehic3EZIqkOBt.jpg"
+  },
+  {
+    "id": 126,
+    "titulo": "Inglourious Basterds",
+    "anio": 2009,
+    "generos": [
+      "Drama",
+      "Suspense",
+      "Bélica"
+    ],
+    "poster": "/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg"
+  },
+  {
+    "id": 127,
+    "titulo": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+    "anio": 2021,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "poster": "/md5wZRRj8biHrGtyitgBZo7674t.jpg"
+  },
+  {
+    "id": 128,
+    "titulo": "Wolf Children",
+    "anio": 2012,
+    "generos": [
+      "Animación",
+      "Familia",
+      "Drama",
+      "Fantasía"
+    ],
+    "poster": "/vHMvBkr42Gh3OORcnmfCFfqJ1E.jpg"
+  },
+  {
+    "id": 129,
+    "titulo": "The Prestige",
+    "anio": 2006,
+    "generos": [
+      "Drama",
+      "Misterio",
+      "Ciencia ficción"
+    ],
+    "poster": "/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg"
+  },
+  {
+    "id": 130,
+    "titulo": "Five Feet Apart",
+    "anio": 2019,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "poster": "/kreTuJBkUjVWePRfhHZuYfhNE1T.jpg"
+  },
+  {
+    "id": 131,
+    "titulo": "Klaus",
+    "anio": 2019,
+    "generos": [
+      "Animación",
+      "Familia",
+      "Comedia"
+    ],
+    "poster": "/q125RHUDgR4gjwh1QkfYuJLYkL.jpg"
+  },
+  {
+    "id": 132,
+    "titulo": "Coco",
+    "anio": 2017,
+    "generos": [
+      "Familia",
+      "Animación",
+      "Música",
+      "Aventura"
+    ],
+    "poster": "/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg"
+  },
+  {
+    "id": 133,
+    "titulo": "Witness for the Prosecution",
+    "anio": 1957,
+    "generos": [
+      "Drama",
+      "Misterio",
+      "Crimen"
+    ],
+    "poster": "/bCj4EfuehAlgBwVd3diyWyhuuau.jpg"
+  },
+  {
+    "id": 134,
+    "titulo": "Star Wars",
+    "anio": 1977,
+    "generos": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "poster": "/fai0rspsNeJCS69wHNjOdWxcI7P.jpg"
+  },
+  {
+    "id": 135,
+    "titulo": "The Help",
+    "anio": 2011,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/3kmfoWWEc9Vtyuaf9v5VipRgdjx.jpg"
+  },
+  {
+    "id": 136,
+    "titulo": "The Boy, the Mole, the Fox and the Horse",
+    "anio": 2022,
+    "generos": [
+      "Animación",
+      "Familia",
+      "Drama",
+      "Aventura"
+    ],
+    "poster": "/wAKBWRhMmBtrCCuqmFwPm2RGTph.jpg"
+  },
+  {
+    "id": 137,
+    "titulo": "Steven Universe: The Movie",
+    "anio": 2019,
+    "generos": [
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Fantasía",
+      "Drama",
+      "Película de TV"
+    ],
+    "poster": "/8mRgpubxHqnqvENK4Bei30xMDvy.jpg"
+  },
+  {
+    "id": 138,
+    "titulo": "The Shining",
+    "anio": 1980,
+    "generos": [
+      "Terror",
+      "Suspense"
+    ],
+    "poster": "/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg"
+  },
+  {
+    "id": 139,
+    "titulo": "The Furious",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "poster": "/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg"
+  },
+  {
+    "id": 140,
+    "titulo": "Look Back",
+    "anio": 2024,
+    "generos": [
+      "Animación",
+      "Drama"
+    ],
+    "poster": "/4f2EcNkp1Mvp9wE5w7HKxcmACWg.jpg"
+  },
+  {
+    "id": 141,
+    "titulo": "Django Unchained",
+    "anio": 2012,
+    "generos": [
+      "Drama",
+      "Western"
+    ],
+    "poster": "/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg"
+  },
+  {
+    "id": 142,
+    "titulo": "Shutter Island",
+    "anio": 2010,
+    "generos": [
+      "Drama",
+      "Suspense",
+      "Misterio"
+    ],
+    "poster": "/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg"
+  },
+  {
+    "id": 143,
+    "titulo": "Hacksaw Ridge",
+    "anio": 2016,
+    "generos": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "poster": "/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg"
+  },
+  {
+    "id": 144,
+    "titulo": "Ne Zha 2",
+    "anio": 2025,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Fantasía",
+      "Aventura"
+    ],
+    "poster": "/fcs5AdCKliQaQgXsPS9kDejamIJ.jpg"
+  },
+  {
+    "id": 145,
+    "titulo": "Come and See",
+    "anio": 1985,
+    "generos": [
+      "Drama",
+      "Bélica",
+      "Terror",
+      "Historia"
+    ],
+    "poster": "/qNbMsKVzigERgJUbwf8pKyZogpb.jpg"
+  },
+  {
+    "id": 146,
+    "titulo": "Taylor Swift: Reputation Stadium Tour",
+    "anio": 2018,
+    "generos": [
+      "Música"
+    ],
+    "poster": "/niMx0WNoKd55HxohjVnYAL7ySfw.jpg"
+  },
+  {
+    "id": 147,
+    "titulo": "Justice League Dark: Apokolips War",
+    "anio": 2020,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "poster": "/c01Y4suApJ1Wic2xLmaq1QYcfoZ.jpg"
+  },
+  {
+    "id": 148,
+    "titulo": "Doctor Who: The Day of the Doctor",
+    "anio": 2013,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "poster": "/6c0CjymaupC5xerJCemuaSV4CLj.jpg"
+  },
+  {
+    "id": 149,
+    "titulo": "Mommy",
+    "anio": 2014,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/uPDP0cHGOpkr47rdCdHWo4CyiPj.jpg"
+  },
+  {
+    "id": 150,
+    "titulo": "The Apartment",
+    "anio": 1960,
+    "generos": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg"
+  },
+  {
+    "id": 151,
+    "titulo": "Investigation of a Citizen Above Suspicion",
+    "anio": 1970,
+    "generos": [
+      "Drama",
+      "Suspense"
+    ],
+    "poster": "/vPTZwlq1IC4o1DCsEZEl2uGljzm.jpg"
+  },
+  {
+    "id": 152,
+    "titulo": "A Brighter Summer Day",
+    "anio": 1991,
+    "generos": [
+      "Crimen",
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/3l8fOAwiN3N5n3hHnZ51eog7Zu2.jpg"
+  },
+  {
+    "id": 153,
+    "titulo": "Terminator 2: Judgment Day",
+    "anio": 1991,
+    "generos": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "poster": "/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg"
+  },
+  {
+    "id": 154,
+    "titulo": "The Handmaiden",
+    "anio": 2016,
+    "generos": [
+      "Suspense",
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/dLlH4aNHdnmf62umnInL8xPlPzw.jpg"
+  },
+  {
+    "id": 155,
+    "titulo": "Alien",
+    "anio": 1979,
+    "generos": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "poster": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg"
+  },
+  {
+    "id": 156,
+    "titulo": "Memento",
+    "anio": 2000,
+    "generos": [
+      "Misterio",
+      "Suspense"
+    ],
+    "poster": "/nzlv62aC0octS5AklAiWpXLX9Z0.jpg"
+  },
+  {
+    "id": 157,
+    "titulo": "My Mom Is a Character 3",
+    "anio": 2019,
+    "generos": [
+      "Comedia"
+    ],
+    "poster": "/zw77BFPGJ73Lig8GwRzYj1XHq53.jpg"
+  },
+  {
+    "id": 158,
+    "titulo": "Red Beard",
+    "anio": 1965,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/iYNH3Re0JSypoYaWvZtERUnNaJL.jpg"
+  },
+  {
+    "id": 159,
+    "titulo": "20th Century Girl",
+    "anio": 2022,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "poster": "/od22ftNnyag0TTxcnJhlsu3aLoU.jpg"
+  },
+  {
+    "id": 160,
+    "titulo": "The Super Mario Galaxy Movie",
+    "anio": 2026,
+    "generos": [
+      "Familia",
+      "Comedia",
+      "Aventura",
+      "Fantasía",
+      "Animación"
+    ],
+    "poster": "/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg"
+  },
+  {
+    "id": 161,
+    "titulo": "Good Will Hunting",
+    "anio": 1997,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/z2FnLKpFi1HPO7BEJxdkv6hpJSU.jpg"
+  },
+  {
+    "id": 162,
+    "titulo": "A Clockwork Orange",
+    "anio": 1971,
+    "generos": [
+      "Ciencia ficción",
+      "Crimen"
+    ],
+    "poster": "/4sHeTAp65WrSSuc05nRBKddhBxO.jpg"
+  },
+  {
+    "id": 163,
+    "titulo": "Colony",
+    "anio": 2026,
+    "generos": [
+      "Terror",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "poster": "/enz3WLx5QU1FUyhXZld04QWIc6N.jpg"
+  },
+  {
+    "id": 164,
+    "titulo": "The Human Condition I: No Greater Love",
+    "anio": 1959,
+    "generos": [
+      "Bélica",
+      "Drama",
+      "Historia"
+    ],
+    "poster": "/q7godavx5XEbeVxEeqi4pmiOKdI.jpg"
+  },
+  {
+    "id": 165,
+    "titulo": "TAYLOR SWIFT | THE ERAS TOUR",
+    "anio": 2023,
+    "generos": [
+      "Música"
+    ],
+    "poster": "/jf3YO8hOqGHCupsREf5qymYq1n.jpg"
+  },
+  {
+    "id": 166,
+    "titulo": "Coyote vs. Acme",
+    "anio": 2026,
+    "generos": [
+      "Comedia",
+      "Aventura",
+      "Familia",
+      "Animación"
+    ],
+    "poster": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg"
+  },
+  {
+    "id": 167,
+    "titulo": "Wolfwalkers",
+    "anio": 2020,
+    "generos": [
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Fantasía"
+    ],
+    "poster": "/vqGiNbdc2sDwsnivMMYzwAoSSu6.jpg"
+  },
+  {
+    "id": 168,
+    "titulo": "The Truman Show",
+    "anio": 1998,
+    "generos": [
+      "Comedia",
+      "Drama"
+    ],
+    "poster": "/vuza0WqY239yBXOadKlGwJsZJFE.jpg"
+  },
+  {
+    "id": 169,
+    "titulo": "Bicycle Thieves",
+    "anio": 1948,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/fGvWNHxCaYX4UgnByZXytPjZRzP.jpg"
+  },
+  {
+    "id": 170,
+    "titulo": "The Usual Suspects",
+    "anio": 1995,
+    "generos": [
+      "Drama",
+      "Crimen",
+      "Suspense"
+    ],
+    "poster": "/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg"
+  },
+  {
+    "id": 171,
+    "titulo": "Silenced",
+    "anio": 2011,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/mbMp0oIFmYnw0i5gzRoKt8cH5ve.jpg"
+  },
+  {
+    "id": 172,
+    "titulo": "The Departed",
+    "anio": 2006,
+    "generos": [
+      "Drama",
+      "Suspense",
+      "Crimen"
+    ],
+    "poster": "/nT97ifVT2J1yMQmeq20Qblg61T.jpg"
+  },
+  {
+    "id": 173,
+    "titulo": "Obsession",
+    "anio": 2026,
+    "generos": [
+      "Terror",
+      "Suspense"
+    ],
+    "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg"
+  },
+  {
+    "id": 174,
+    "titulo": "Scarface",
+    "anio": 1983,
+    "generos": [
+      "Acción",
+      "Crimen",
+      "Drama"
+    ],
+    "poster": "/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg"
+  },
+  {
+    "id": 175,
+    "titulo": "Top Gun: Maverick",
+    "anio": 2022,
+    "generos": [
+      "Acción",
+      "Drama"
+    ],
+    "poster": "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg"
+  },
+  {
+    "id": 176,
+    "titulo": "Love Hurts",
+    "anio": 2002,
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/kbtgdKUEnX76MOJ7w30js5vSNLT.jpg"
+  },
+  {
+    "id": 177,
+    "titulo": "Tenzing",
+    "anio": 2026,
+    "generos": [
+      "Drama",
+      "Historia",
+      "Aventura"
+    ],
+    "poster": "/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg"
+  },
+  {
+    "id": 178,
+    "titulo": "Tokyo Story",
+    "anio": 1953,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/g2YbTYKpY7N2yDSk7BfXZ18I5QV.jpg"
+  },
+  {
+    "id": 179,
+    "titulo": "The Art of Racing in the Rain",
+    "anio": 2019,
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/mi5VN4ww0JZgRFJIaPxxTGKjUg7.jpg"
+  },
+  {
+    "id": 180,
+    "titulo": "Maquia: When the Promised Flower Blooms",
+    "anio": 2018,
+    "generos": [
+      "Animación",
+      "Drama",
+      "Fantasía"
+    ],
+    "poster": "/hL3NqRE2ccR4Y2sYSJTrmalRjrz.jpg"
+  },
+  {
+    "id": 181,
+    "titulo": "Casablanca",
+    "anio": 1943,
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "poster": "/lGCEKlJo2CnWydQj7aamY7s1S7Q.jpg"
+  },
+  {
+    "id": 182,
+    "titulo": "Runner",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Comedia",
+      "Suspense"
+    ],
+    "poster": "/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg"
+  },
+  {
+    "id": 183,
+    "titulo": "Dune: Part Two",
+    "anio": 2024,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "poster": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg"
+  },
+  {
+    "id": 184,
+    "titulo": "The Forge",
+    "anio": 2024,
+    "generos": [
+      "Drama",
+      "Familia"
+    ],
+    "poster": "/oranxontIQRmhuyQlkoAwxpeBYz.jpg"
+  },
+  {
+    "id": 185,
+    "titulo": "Togo",
+    "anio": 2019,
+    "generos": [
+      "Aventura",
+      "Historia",
+      "Drama"
+    ],
+    "poster": "/921q4gPNN4J6UxvKaw6SCNBe3F8.jpg"
+  },
+  {
+    "id": 186,
+    "titulo": "Better Days",
+    "anio": 2019,
+    "generos": [
+      "Drama",
+      "Crimen",
+      "Romance"
+    ],
+    "poster": "/csVZ2ZQCj98XdZoCuW1aixMYJ0W.jpg"
+  },
+  {
+    "id": 187,
+    "titulo": "The Kid",
+    "anio": 1921,
+    "generos": [
+      "Comedia",
+      "Drama"
+    ],
+    "poster": "/drgMcyTsySQBnUPGaBThCHGdlWT.jpg"
+  },
+  {
+    "id": 188,
+    "titulo": "The Seventh Seal",
+    "anio": 1957,
+    "generos": [
+      "Fantasía",
+      "Drama"
+    ],
+    "poster": "/wcZ21zrOsy0b52AfAF50XpTiv75.jpg"
+  },
+  {
+    "id": 189,
+    "titulo": "Vertigo",
+    "anio": 1958,
+    "generos": [
+      "Misterio",
+      "Romance",
+      "Suspense"
+    ],
+    "poster": "/15uOEfqBNTVtDUT7hGBVCka0rZz.jpg"
+  },
+  {
+    "id": 190,
+    "titulo": "Capernaum",
+    "anio": 2018,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/mFnfTVADj8yOxwzprYOmTPselk8.jpg"
+  },
+  {
+    "id": 191,
+    "titulo": "WALL·E",
+    "anio": 2008,
+    "generos": [
+      "Animación",
+      "Familia",
+      "Ciencia ficción"
+    ],
+    "poster": "/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg"
+  },
+  {
+    "id": 192,
+    "titulo": "My Hero Academia: Heroes Rising",
+    "anio": 2019,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Fantasía",
+      "Aventura"
+    ],
+    "poster": "/kpWsIkfXrnQ1pmR79qAHHq7DPxc.jpg"
+  },
+  {
+    "id": 193,
+    "titulo": "How to Make Millions Before Grandma Dies",
+    "anio": 2024,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/9Xa0Grd2jq2lM2gqcoTB4F9TjMd.jpg"
+  },
+  {
+    "id": 194,
+    "titulo": "Singin' in the Rain",
+    "anio": 1952,
+    "generos": [
+      "Comedia",
+      "Romance"
+    ],
+    "poster": "/jDNkVrNtVeTdctYdUUgEHNl7VnM.jpg"
+  },
+  {
+    "id": 195,
+    "titulo": "Piper",
+    "anio": 2016,
+    "generos": [
+      "Familia",
+      "Animación"
+    ],
+    "poster": "/5fu2d809jepLwEpES7wggiECLoQ.jpg"
+  },
+  {
+    "id": 196,
+    "titulo": "The World of Apu",
+    "anio": 1959,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/6Tz1Q69o2n3Zwb0ZffzPL0nFt2T.jpg"
+  },
+  {
+    "id": 197,
+    "titulo": "Persona",
+    "anio": 1966,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/cl0HEZT8UfzLqaMrYTvGNHOfPYj.jpg"
+  },
+  {
+    "id": 198,
+    "titulo": "Full Metal Jacket",
+    "anio": 1987,
+    "generos": [
+      "Drama",
+      "Bélica"
+    ],
+    "poster": "/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg"
+  },
+  {
+    "id": 199,
+    "titulo": "Central Station",
+    "anio": 1998,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "/zJvp7XjQ2LhPbDVYhFXyucs40vR.jpg"
+  },
+  {
+    "id": 200,
+    "titulo": "“The Shorts” by Aldo, Giovanni and Giacomo",
+    "anio": 1996,
+    "generos": [
+      "Comedia"
+    ],
+    "poster": "/y3hEulMYSTQuvmI5jBTyWrcvJQX.jpg"
+  },
+  {
+    "id": 201,
+    "titulo": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+    "anio": 1964,
+    "generos": [
+      "Comedia",
+      "Bélica"
+    ],
+    "poster": "/gHm96BRW4GoI339rF1vYoYTB6Qe.jpg"
+  },
+  {
+    "id": 202,
+    "titulo": "Taxi Driver",
+    "anio": 1976,
+    "generos": [
+      "Crimen",
+      "Drama"
+    ],
+    "poster": "/ekstpH614fwDX8DUln1a2Opz0N8.jpg"
+  }
 ]

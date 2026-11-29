@@ -1,0 +1,1513 @@
+:root {
+  --fondo: #f7faf8;
+  --sup-0: #ffffff;
+  --sup-1: #f1f4f2;
+  --sup-2: #ecefec;
+  --sup-3: #e6e9e7;
+  --sup-4: #e0e3e1;
+  --texto: #181c1b;
+  --texto-2: #3f4945;
+  --borde: #6f7975;
+  --linea: #bec9c4;
+  --primario: #005141;
+  --primario-texto: #005141;
+  --sobre-primario: #ffffff;
+  --acento: #b22b18;
+  --sobre-acento: #ffffff;
+  --estrella: #d8a73b;
+  --invertido: #2d3130;
+  --sobre-invertido: #eef1ef;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --fondo: #111816;
+  --sup-0: #09100e;
+  --sup-1: #1c2622;
+  --sup-2: #1c2622;
+  --sup-3: #242b29;
+  --sup-4: #2f3634;
+  --texto: #eef0eb;
+  --texto-2: #a3b0ac;
+  --borde: #88938e;
+  --linea: #2a3631;
+  --primario: #176b58;
+  --primario-texto: #5fc9aa;
+  --sobre-primario: #eef0eb;
+  --acento: #ef563e;
+  --sobre-acento: #eef0eb;
+  --invertido: #eef0eb;
+  --sobre-invertido: #111816;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --fondo: #111816;
+    --sup-0: #09100e;
+    --sup-1: #1c2622;
+    --sup-2: #1c2622;
+    --sup-3: #242b29;
+    --sup-4: #2f3634;
+    --texto: #eef0eb;
+    --texto-2: #a3b0ac;
+    --borde: #88938e;
+    --linea: #2a3631;
+    --primario: #176b58;
+    --primario-texto: #5fc9aa;
+    --sobre-primario: #eef0eb;
+    --acento: #ef563e;
+    --sobre-acento: #eef0eb;
+    --invertido: #eef0eb;
+    --sobre-invertido: #111816;
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  font-family: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  background: var(--fondo);
+  color: var(--texto);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--acento);
+  color: var(--sobre-acento);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 2px;
+}
+
+.mono {
+  font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+
+.titular {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* ---------- Estructura ---------- */
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--fondo) 92%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid color-mix(in srgb, var(--linea) 60%, transparent);
+}
+.cabecera-interior {
+  max-width: 1320px;
+  height: 4rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.cabecera-izq {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  min-width: 0;
+}
+.marca {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  white-space: nowrap;
+}
+.marca b {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: 1.375rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--primario-texto);
+}
+.marca span {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.menu {
+  display: flex;
+  gap: 1.5rem;
+}
+.menu a {
+  padding: 0.5rem 0;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s;
+}
+.menu a:hover {
+  color: var(--texto);
+}
+.menu a[aria-current="page"] {
+  color: var(--texto);
+  font-weight: 600;
+  border-bottom-color: var(--acento);
+}
+
+.boton-tema {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 2.25rem;
+  padding: 0 0.7rem;
+  background: none;
+  border: 1px solid color-mix(in srgb, var(--borde) 40%, transparent);
+  color: var(--texto-2);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+.boton-tema:hover {
+  color: var(--texto);
+  border-color: var(--borde);
+}
+.boton-tema svg {
+  width: 16px;
+  height: 16px;
+}
+.icono-luna {
+  display: none;
+}
+:root[data-theme="dark"] .icono-sol {
+  display: none;
+}
+:root[data-theme="dark"] .icono-luna {
+  display: block;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .icono-sol {
+    display: none;
+  }
+  :root:not([data-theme]) .icono-luna {
+    display: block;
+  }
+}
+
+.contenedor {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+  min-height: calc(100vh - 8rem);
+}
+
+.pie {
+  border-top: 1px solid color-mix(in srgb, var(--linea) 60%, transparent);
+  padding: 1.5rem 0;
+}
+.pie-interior {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.pie-interior::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: var(--primario-texto);
+}
+
+/* ---------- Títulos de página ---------- */
+.encabezado-pagina {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+.encabezado-pagina h1 {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: 3rem;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.sobretitulo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.4rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.sello {
+  padding: 0.1rem 0.5rem;
+  background: var(--primario);
+  color: var(--sobre-primario);
+  letter-spacing: 0.1em;
+}
+
+/* ---------- Buscador ---------- */
+.buscador {
+  position: relative;
+  width: min(100%, 460px);
+  z-index: 30;
+}
+.buscador-campo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 1rem;
+  background: var(--sup-1);
+  border-bottom: 2px solid var(--acento);
+  transition: background 0.2s;
+}
+.buscador-campo:focus-within {
+  background: var(--sup-0);
+}
+.buscador-campo svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: var(--texto-2);
+}
+.buscador-campo input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  outline: 0;
+  color: var(--texto);
+  font: inherit;
+}
+.buscador-campo input::placeholder {
+  color: var(--borde);
+}
+.buscador-campo input::-webkit-search-cancel-button {
+  display: none;
+}
+.buscador-boton {
+  padding: 0.2rem 0.5rem;
+  background: none;
+  border: 0;
+  color: var(--texto-2);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.buscador-boton:hover {
+  color: var(--acento);
+}
+
+.sugerencias {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--sup-0);
+  border: 1px solid var(--linea);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+.sugerencias-titulo {
+  padding: 0.3rem 1rem;
+  background: var(--sup-3);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.sugerencias li + li {
+  border-top: 1px solid var(--sup-4);
+}
+.sugerencias button {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem;
+  background: none;
+  border: 0;
+  color: var(--texto);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.sugerencias button:hover,
+.sugerencias button.resaltada {
+  background: var(--sup-1);
+}
+.sugerencias button.resaltada::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  pointer-events: none;
+  --m: var(--acento);
+  background:
+    linear-gradient(var(--m), var(--m)) top left / 8px 2px no-repeat,
+    linear-gradient(var(--m), var(--m)) top left / 2px 8px no-repeat,
+    linear-gradient(var(--m), var(--m)) top right / 8px 2px no-repeat,
+    linear-gradient(var(--m), var(--m)) top right / 2px 8px no-repeat,
+    linear-gradient(var(--m), var(--m)) bottom left / 8px 2px no-repeat,
+    linear-gradient(var(--m), var(--m)) bottom left / 2px 8px no-repeat,
+    linear-gradient(var(--m), var(--m)) bottom right / 8px 2px no-repeat,
+    linear-gradient(var(--m), var(--m)) bottom right / 2px 8px no-repeat;
+}
+.sugerencia-miniatura {
+  flex: none;
+  width: 40px;
+  height: 56px;
+  background: var(--sup-2);
+  overflow: hidden;
+}
+.sugerencia-miniatura img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sugerencia-texto {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.sugerencia-texto strong {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sugerencia-texto small {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  color: var(--texto-2);
+}
+.sugerencia-texto mark {
+  background: none;
+  color: var(--acento);
+  font-weight: 700;
+}
+.sugerencias-pie {
+  width: 100%;
+  padding: 0.5rem;
+  background: var(--sup-3);
+  border: 0;
+  color: var(--acento);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+  cursor: pointer;
+}
+.sugerencias-pie:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Barra de orden ---------- */
+.barra-orden {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--sup-4);
+}
+.orden {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+}
+.orden > span {
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.orden a {
+  position: relative;
+  padding: 0.25rem 0;
+  color: var(--texto-2);
+  transition: color 0.15s;
+}
+.orden a:hover {
+  color: var(--texto);
+}
+.orden a.activa {
+  color: var(--texto);
+  font-weight: 700;
+}
+.orden a.activa::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--acento);
+}
+.conteo {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.conteo strong {
+  color: var(--texto);
+}
+.aviso-busqueda {
+  margin-top: 1.25rem;
+  color: var(--texto-2);
+}
+.aviso-busqueda a {
+  color: var(--acento);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- Cuadrícula de películas ---------- */
+.cuadricula {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 2.5rem 1rem;
+  padding: 2rem 0 1rem;
+}
+.cuadricula-tmdb {
+  gap: 2.5rem 1.5rem;
+}
+.pelicula {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.portada {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  width: 100%;
+  margin-bottom: 0.6rem;
+  background: var(--sup-4);
+}
+.portada img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+.pelicula:hover .portada img {
+  transform: scale(1.02);
+}
+.portada-vacia {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: 2.4rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: rgba(255, 255, 255, 0.92);
+  background: hsl(var(--h) 38% 34%);
+}
+
+/* Marcas de encuadre en las cuatro esquinas */
+.marco::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+  --m: var(--primario-texto);
+  background:
+    linear-gradient(var(--m), var(--m)) top left / 10px 2px no-repeat,
+    linear-gradient(var(--m), var(--m)) top left / 2px 10px no-repeat,
+    linear-gradient(var(--m), var(--m)) top right / 10px 2px no-repeat,
+    linear-gradient(var(--m), var(--m)) top right / 2px 10px no-repeat,
+    linear-gradient(var(--m), var(--m)) bottom left / 10px 2px no-repeat,
+    linear-gradient(var(--m), var(--m)) bottom left / 2px 10px no-repeat,
+    linear-gradient(var(--m), var(--m)) bottom right / 10px 2px no-repeat,
+    linear-gradient(var(--m), var(--m)) bottom right / 2px 10px no-repeat;
+}
+.pelicula:hover .marco::after,
+.pelicula:focus-within .marco::after {
+  opacity: 1;
+}
+
+.etiqueta-portada {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.1rem 0.4rem;
+  background: color-mix(in srgb, var(--invertido) 90%, transparent);
+  color: var(--sobre-invertido);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.625rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.pelicula h2 {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: 1.375rem;
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: color 0.15s;
+}
+.pelicula:hover h2 {
+  color: var(--acento);
+}
+.pelicula-datos {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 0.1rem;
+  min-width: 0;
+  font-size: 0.8125rem;
+  color: var(--texto-2);
+}
+.pelicula-datos .mono {
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+.pelicula-datos .generos {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.separador {
+  color: var(--linea);
+}
+.nota {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.25rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+}
+.nota strong {
+  font-weight: 600;
+}
+.nota-cantidad {
+  margin-top: 0.1rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  color: var(--borde);
+}
+.sin-resenas {
+  margin-top: 0.25rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  color: var(--acento);
+}
+.nota-tmdb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 0.4rem;
+  margin-top: 0.3rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  color: var(--texto-2);
+}
+.nota-tmdb strong {
+  color: var(--texto);
+}
+
+/* ---------- Estrellas ---------- */
+.estrellas {
+  --pct: calc(var(--valor) / 5 * 100%);
+  display: inline-block;
+  font-size: 0.95rem;
+  line-height: 1;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, var(--estrella) var(--pct), var(--linea) var(--pct));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  white-space: nowrap;
+}
+.estrellas::before {
+  content: "★★★★★";
+}
+.estrellas-grandes {
+  font-size: 1.25rem;
+  letter-spacing: 3px;
+}
+
+/* ---------- Paginación ---------- */
+.paginacion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+}
+.paginacion-texto {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.paginacion-texto::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: var(--primario-texto);
+}
+.paginacion-botones {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.pag {
+  min-width: 2.25rem;
+  height: 2.25rem;
+  padding: 0 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--sup-3);
+  color: var(--texto);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  transition: background 0.15s, color 0.15s;
+}
+a.pag:hover {
+  background: var(--sup-4);
+}
+.pag.numero {
+  padding: 0;
+}
+.pag.actual {
+  background: var(--primario);
+  color: var(--sobre-primario);
+  font-weight: 700;
+}
+.pag.desactivada {
+  color: var(--borde);
+  opacity: 0.6;
+}
+.pag-puntos {
+  padding: 0 0.25rem;
+  color: var(--borde);
+}
+
+.bloque-paginas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1rem;
+  background: var(--sup-2);
+  font-family: "IBM Plex Mono", monospace;
+}
+.bloque-paginas .pag {
+  font-size: 0.75rem;
+}
+.bloque-paginas a.pag {
+  background: var(--sup-0);
+}
+.bloque-paginas a.pag:hover {
+  background: var(--primario);
+  color: var(--sobre-primario);
+}
+.bloque-paginas .estado {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.bloque-paginas .estado b {
+  color: var(--primario-texto);
+}
+
+/* ---------- Catálogo TMDB ---------- */
+.consola {
+  margin-top: 0.5rem;
+  padding: 1rem;
+  background: var(--sup-0);
+}
+.consola form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.consola-campo {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 1rem;
+  background: var(--sup-1);
+}
+.consola-campo svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: var(--texto-2);
+}
+.consola-campo input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  outline: 0;
+  color: var(--texto);
+  font: inherit;
+}
+.consola-campo input::placeholder {
+  color: var(--borde);
+}
+.boton-accion {
+  padding: 0.75rem 2rem;
+  background: var(--acento);
+  border: 0;
+  color: var(--sobre-acento);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.boton-accion:hover {
+  background: var(--invertido);
+  color: var(--sobre-invertido);
+}
+.error-tmdb {
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  background: var(--sup-1);
+  border-left: 3px solid var(--acento);
+}
+
+.atribucion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--sup-1);
+}
+.atribucion-logo {
+  width: 7rem;
+  flex: none;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--primario-texto);
+}
+.atribucion-logo img {
+  width: 100%;
+  height: auto;
+}
+.atribucion p {
+  flex: 1;
+  min-width: 240px;
+  max-width: 42rem;
+  padding-left: 1.25rem;
+  border-left: 1px solid var(--linea);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--texto-2);
+}
+
+/* ---------- Detalle ---------- */
+.detalle-barra {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 2.5rem;
+}
+.volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+  transition: color 0.15s;
+}
+.volver:hover {
+  color: var(--acento);
+}
+.volver svg {
+  width: 16px;
+  height: 16px;
+}
+
+.ficha {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 2.5rem 1.5rem;
+  align-items: start;
+  padding-bottom: 4rem;
+}
+.ficha-poster {
+  position: relative;
+}
+.ficha-poster::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  pointer-events: none;
+  --m: var(--acento);
+  background:
+    linear-gradient(var(--m), var(--m)) top left / 12px 1px no-repeat,
+    linear-gradient(var(--m), var(--m)) top left / 1px 12px no-repeat,
+    linear-gradient(var(--m), var(--m)) top right / 12px 1px no-repeat,
+    linear-gradient(var(--m), var(--m)) top right / 1px 12px no-repeat,
+    linear-gradient(var(--m), var(--m)) bottom left / 12px 1px no-repeat,
+    linear-gradient(var(--m), var(--m)) bottom left / 1px 12px no-repeat,
+    linear-gradient(var(--m), var(--m)) bottom right / 12px 1px no-repeat,
+    linear-gradient(var(--m), var(--m)) bottom right / 1px 12px no-repeat;
+}
+.ficha-marco {
+  aspect-ratio: 2 / 3;
+  width: 100%;
+  overflow: hidden;
+  background: var(--sup-4);
+}
+.ficha-marco img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.15);
+  transition: filter 0.7s ease-out;
+}
+.ficha-marco img:hover {
+  filter: none;
+}
+.ficha-texto {
+  min-width: 0;
+  padding-left: 1rem;
+}
+.ficha-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin-bottom: 0.5rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.ficha-texto h1 {
+  margin-bottom: 1rem;
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-bottom: 1.5rem;
+}
+.chip {
+  padding: 0.2rem 0.5rem;
+  background: var(--sup-2);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.sinopsis {
+  max-width: 42rem;
+  margin-bottom: 2.5rem;
+  font-size: 1.125rem;
+  line-height: 1.75;
+  color: color-mix(in srgb, var(--texto) 90%, transparent);
+}
+.creditos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1.5rem;
+  background: var(--sup-1);
+}
+.creditos dt {
+  margin-bottom: 0.25rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.creditos dd {
+  margin: 0;
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: 1.375rem;
+  line-height: 1.25;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.creditos dd.sin-dato {
+  font-family: "Instrument Sans", system-ui, sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: var(--texto-2);
+}
+
+.aviso {
+  margin-bottom: 2rem;
+  padding: 0.9rem 1.25rem;
+  background: var(--sup-1);
+  border-left: 3px solid var(--acento);
+  color: var(--texto-2);
+}
+
+.regla {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 2rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.regla::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: color-mix(in srgb, var(--linea) 70%, transparent);
+}
+
+.valoraciones {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+.valoracion {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem;
+  background: var(--sup-1);
+}
+.valoracion-titulo {
+  margin-bottom: 1rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.valoracion-titulo.local {
+  color: var(--primario-texto);
+}
+.valoracion-titulo.externa {
+  color: var(--acento);
+}
+.valoracion-numero {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+}
+.valoracion-numero strong {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: 4.5rem;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.valoracion-numero strong.sin-nota {
+  font-size: 1.375rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--texto-2);
+}
+.valoracion-numero span {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: var(--texto-2);
+}
+.valoracion-pie {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 0.6rem 1rem;
+  background: var(--sup-2);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.seccion {
+  margin-bottom: 4rem;
+}
+.seccion-cabeza {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1.5rem;
+}
+.seccion h2,
+.seccion-cabeza h2 {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: 2rem;
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.seccion-cabeza span {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+
+.reparto {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+.actor-foto {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+  background: var(--sup-4);
+}
+.actor-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.1);
+  transition: transform 0.5s, filter 0.5s;
+}
+.actor:hover .actor-foto img {
+  transform: scale(1.05);
+  filter: none;
+}
+.actor-numero {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.1rem 0.4rem;
+  background: color-mix(in srgb, var(--invertido) 80%, transparent);
+  color: var(--sobre-invertido);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+}
+.actor h3 {
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.actor span {
+  display: block;
+  margin-top: 0.1rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+
+/* Pestañas de reseñas */
+.pestanas {
+  display: inline-flex;
+  gap: 0.5rem;
+  padding: 0.25rem;
+  background: var(--sup-2);
+}
+.pestanas button {
+  padding: 0.5rem 1rem;
+  background: none;
+  border: 0;
+  color: var(--texto-2);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+.pestanas button:hover {
+  color: var(--texto);
+}
+.pestanas button[aria-selected="true"] {
+  background: var(--acento);
+  color: var(--sobre-acento);
+  font-weight: 600;
+}
+.lista-resenas {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.resena {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 1rem;
+  padding: 1.5rem;
+  background: var(--sup-1);
+  overflow-wrap: anywhere;
+  transition: background 0.15s;
+}
+.resena:hover {
+  background: var(--sup-2);
+}
+.resena-autor {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  min-width: 0;
+}
+.avatar {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: grid;
+  place-items: center;
+  background: var(--primario);
+  color: var(--sobre-primario);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.avatar.alt {
+  background: var(--sup-4);
+  color: var(--texto);
+}
+.resena-nombre {
+  font-weight: 600;
+}
+.resena-fecha {
+  margin-top: 0.1rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.resena-nota {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  font-weight: 700;
+}
+.resena-texto {
+  max-width: 42rem;
+  white-space: pre-wrap;
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--texto) 90%, transparent);
+}
+.vacio {
+  padding: 1.25rem 1.5rem;
+  background: var(--sup-1);
+  color: var(--texto-2);
+}
+.paginacion-resenas {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--texto-2);
+}
+.paginacion-resenas a:hover {
+  color: var(--acento);
+}
+.nota-externa {
+  margin-bottom: 1rem;
+  color: var(--texto-2);
+  font-size: 0.8125rem;
+}
+
+/* Formulario de reseña */
+.formulario-resena {
+  max-width: 48rem;
+}
+.formulario-resena > p {
+  margin-top: 0.25rem;
+  color: var(--texto-2);
+}
+.formulario-resena form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+.campo label,
+.campo-etiqueta {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  background: var(--sup-1);
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: var(--texto);
+  font: inherit;
+  transition: background 0.15s, border-color 0.15s;
+}
+.campo textarea {
+  min-height: 7.5rem;
+  resize: vertical;
+  line-height: 1.6;
+}
+.campo input::placeholder,
+.campo textarea::placeholder {
+  color: var(--borde);
+}
+.campo input:focus,
+.campo textarea:focus {
+  outline: 0;
+  background: var(--sup-2);
+  border-bottom-color: var(--acento);
+}
+
+.selector-estrellas-cabeza {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.selector-valor {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--acento);
+}
+.selector-estrellas {
+  position: relative;
+  display: inline-block;
+  padding: 0.25rem 0;
+  font-size: 2rem;
+  line-height: 1;
+  letter-spacing: 4px;
+}
+.selector-estrellas .estrellas {
+  font-size: inherit;
+  letter-spacing: inherit;
+}
+.selector-mitades {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+}
+.selector-mitades button {
+  padding: 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.selector-mitades button:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: -2px;
+}
+
+.envio {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.boton-guardar {
+  padding: 0.75rem 2rem;
+  background: var(--primario);
+  border: 0;
+  color: var(--sobre-primario);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.boton-guardar:hover {
+  background: var(--invertido);
+  color: var(--sobre-invertido);
+}
+.mensaje {
+  padding: 0.5rem 0.9rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+}
+.mensaje.ok {
+  background: var(--sup-2);
+  border-left: 3px solid var(--primario-texto);
+  color: var(--primario-texto);
+  font-weight: 600;
+}
+.mensaje.error {
+  background: var(--sup-2);
+  border-left: 3px solid var(--acento);
+  color: var(--acento);
+  font-weight: 600;
+}
+
+/* ---------- Pantallas pequeñas ---------- */
+@media (max-width: 1100px) {
+  .cuadricula {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 800px) {
+  .cuadricula {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ficha,
+  .resena {
+    grid-template-columns: 1fr;
+  }
+  .ficha-texto {
+    padding-left: 0;
+  }
+  .ficha-poster {
+    max-width: 320px;
+  }
+  .creditos {
+    grid-template-columns: 1fr;
+  }
+  .valoraciones {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .cabecera-interior {
+    padding: 0 1rem;
+  }
+  .cabecera-izq {
+    gap: 1rem;
+  }
+  .marca span {
+    display: none;
+  }
+  .menu {
+    gap: 1rem;
+  }
+  .contenedor {
+    padding: 1.5rem 1rem 3rem;
+  }
+  .cuadricula {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 0.75rem;
+  }
+  .encabezado-pagina h1,
+  .ficha-texto h1 {
+    font-size: 2rem;
+  }
+  .pelicula h2 {
+    font-size: 1.125rem;
+  }
+  .valoracion-numero strong {
+    font-size: 2.75rem;
+  }
+  .boton-tema span {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
