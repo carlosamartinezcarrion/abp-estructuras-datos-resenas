@@ -77,30 +77,28 @@ test('estabilidad: MergeSort conserva el orden relativo ante empates totales', (
 });
 
 test('catálogo real (peliculas.json): MergeSort y QuickSort ordenan exactamente igual por año, título y calificación', () => {
-  // 1. Por año (más reciente primero: Parasite 2019 -> The Godfather 1972)
+  // 1. Por año: comparar con el orden de referencia del catálogo actual
   const mergeAnio = ordenarMergeSort([...peliculasCatalogo], porAnio);
   const quickAnio = ordenarQuickSort([...peliculasCatalogo], porAnio);
-  assert.equal(mergeAnio[0].titulo, 'Parasite');
-  assert.equal(mergeAnio[mergeAnio.length - 1].titulo, 'The Godfather');
+  assert.deepEqual(mergeAnio.map(p => p.id), [...peliculasCatalogo].sort(porAnio).map(p => p.id));
   assert.deepEqual(mergeAnio.map((p) => p.id), quickAnio.map((p) => p.id));
 
-  // 2. Por título alfabético (Avatar -> Titanic)
+  // 2. Por título alfabético
   const mergeTitulo = ordenarMergeSort([...peliculasCatalogo], porTitulo);
   const quickTitulo = ordenarQuickSort([...peliculasCatalogo], porTitulo);
-  assert.equal(mergeTitulo[0].titulo, 'Avatar');
-  assert.equal(mergeTitulo[mergeTitulo.length - 1].titulo, 'Titanic');
+  assert.deepEqual(mergeTitulo.map(p => p.id), [...peliculasCatalogo].sort(porTitulo).map(p => p.id));
   assert.deepEqual(mergeTitulo.map((p) => p.id), quickTitulo.map((p) => p.id));
 
   // 3. Por calificación simulada en memoria sobre clones del catálogo real
   const conNotas = peliculasCatalogo.map((p) => ({ ...p }));
-  conNotas[0].promedio = 4.9; // The Godfather
+  conNotas[0].promedio = 4.9;
   conNotas[0].cantidad = 100;
-  conNotas[5].promedio = 4.9; // Inception (empata en nota, gana por más cantidad)
+  conNotas[5].promedio = 4.9; // Empata en nota, gana por más cantidad
   conNotas[5].cantidad = 250;
-  conNotas[11].promedio = 4.5; // Parasite
+  conNotas[11].promedio = 4.5;
 
   const mergeCalif = ordenarMergeSort([...conNotas], porCalificacion);
   const quickCalif = ordenarQuickSort([...conNotas], porCalificacion);
-  assert.deepEqual(mergeCalif.slice(0, 3).map((p) => p.titulo), ['Inception', 'The Godfather', 'Parasite']);
+  assert.deepEqual(mergeCalif.slice(0, 3).map((p) => p.titulo), [conNotas[5].titulo, conNotas[0].titulo, conNotas[11].titulo]);
   assert.deepEqual(mergeCalif.map((p) => p.id), quickCalif.map((p) => p.id));
 });

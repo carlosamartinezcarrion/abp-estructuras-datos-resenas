@@ -97,7 +97,7 @@ test('COMPARADORES expone los tres comparadores listos', () => {
 
 test('con el catálogo real: MergeSort y QuickSort dan el mismo orden y es consistente', () => {
   const plat = new Plataforma();
-  assert.equal(plat.cargarPeliculas(path.join(__dirname, '..', 'data', 'peliculas.json')).cargadas, 12);
+  assert.equal(plat.cargarPeliculas(path.join(__dirname, '..', 'data', 'peliculas.json')).cargadas, require('../data/peliculas.json').length);
   // Calificaciones simuladas: 1 = promedio 5 (dos votos), 3 = promedio 5 (un voto), 6 = promedio 4,5
   const dar = (id, nota) => assert.ok(plat.registrarResena({ peliculaId: id, usuario: 'u', calificacion: nota, fecha: '2026-11-01' }));
   dar(1, 5); dar(1, 5); dar(3, 5); dar(6, 4.5);

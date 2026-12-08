@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
-const { busquedaBinariaArchivo, crearArchivoOrdenado, compararClaves } = require('../src/BusquedaBinariaArchivo');
+const { busquedaBinariaArchivo, crearArchivoOrdenado, compararClaves } = require('../src/busquedaBinariaArchivo');
 const { guardarJSONL, indexarPosiciones, cargarJSONL } = require('../src/archivos');
 const { busquedaSecuencial } = require('../src/busqueda');
 
