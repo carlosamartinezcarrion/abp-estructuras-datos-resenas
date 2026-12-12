@@ -41,9 +41,27 @@ function comparar(n, repeticiones = 5) {
 }
 if (require.main === module) {
   medirLineal(generarTareas(1000)); medirHeap(generarTareas(1000));
-  console.log('n,planificador,tiempo_mediana_ms,comparaciones,despachadas,energia_total_Wh,repeticiones');
-  for (const n of [1000, 5000, 20000]) for (const r of comparar(n)) {
-    console.log([r.n,r.nombre,r.tiempoMs.toFixed(3),r.comparaciones,r.despachadas,r.energiaTotalWh.toFixed(2),r.repeticiones].join(','));
+  const filas = [1000, 5000, 20000].flatMap(n => comparar(n));
+  if (process.argv.includes('--csv')) {
+    console.log('n,planificador,tiempo_mediana_ms,comparaciones,despachadas,energia_total_Wh,repeticiones');
+    for (const r of filas) {
+      console.log([r.n,r.nombre,r.tiempoMs.toFixed(3),r.comparaciones,r.despachadas,r.energiaTotalWh.toFixed(2),r.repeticiones].join(','));
+    }
+  } else {
+    const entero = new Intl.NumberFormat('es-EC', {maximumFractionDigits: 0});
+    const decimal = (v, d) => new Intl.NumberFormat('es-EC', {minimumFractionDigits:d, maximumFractionDigits:d}).format(v);
+    console.log('\nAPE08 | COLAS DE PRIORIDAD - BENCHMARK');
+    console.log('Mediana de 5 repeticiones por algoritmo y lote.\n');
+    console.table(filas.map(r => ({
+      'Tareas': entero.format(r.n),
+      'Planificador': r.nombre,
+      'Tiempo (ms)': decimal(r.tiempoMs, 3),
+      'Comparaciones': entero.format(r.comparaciones),
+      'Despachadas': entero.format(r.despachadas),
+      'Energia (Wh)': decimal(r.energiaTotalWh, 2),
+      'Aceleracion': r.nombre === 'Lineal' ? 'Base' : decimal(filas.find(f => f.n === r.n && f.nombre === 'Lineal').tiempoMs / r.tiempoMs, 2) + 'x'
+    })));
+    console.log('Energia estimada de las tareas; no es consumo electrico medido.');
   }
 }
 module.exports = { medirLineal, medirHeap, comparar };
